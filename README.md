@@ -13,7 +13,7 @@
 ### ⚡ currently building
 
 <a href="https://github.com/rauldev-yoru/enishi"><img align="left" width="47%" src="./assets/pin/enishi.svg" /></a>
-<a href="https://github.com/rauldev-yoru/windows-sosa-mcp"><img align="right" width="47%" src="./assets/pin/windows-sosa-mcp.svg" /></a>
+<a href="https://github.com/rauldev-yoru/hub-work"><img align="right" width="47%" src="./assets/pin/hub-work.svg" /></a>
 <br clear="all" />
 
 ### 🔥 stack
